@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Download Space Flight, a free arcade space game for Windows.">
+  <title>Space Flight — Download</title>
+  <style>
+    :root { color-scheme: dark; --bg:#080d1b; --panel:#111a30; --text:#f4f7ff; --muted:#aab6d1; --accent:#7c5cff; --cyan:#50d9ef; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; font-family:system-ui,-apple-system,Segoe UI,sans-serif; color:var(--text);
+      background:radial-gradient(ellipse at 50% 0%,#24366c 0%,#101a36 35%,var(--bg) 75%); }
+    .wrap { width:min(920px,92%); margin:auto; padding:70px 0 40px; }
+    .eyebrow { color:var(--cyan); text-transform:uppercase; letter-spacing:.2em; font-size:.78rem; font-weight:800; }
+    h1 { font-size:clamp(3rem,10vw,6.5rem); line-height:.95; margin:18px 0; letter-spacing:-.07em; }
+    .sub { color:var(--muted); font-size:1.15rem; max-width:620px; line-height:1.7; }
+    .hero { text-align:center; padding:55px 24px; border:1px solid #34446b; border-radius:28px;
+      background:linear-gradient(145deg,#172448dd,#0c1428ee); box-shadow:0 24px 80px #0008; }
+    .ship { font-size:5rem; filter:drop-shadow(0 0 22px #50d9ef99); margin-bottom:12px; }
+    .button { display:inline-block; margin:28px 0 12px; padding:17px 30px; border-radius:14px;
+      background:linear-gradient(100deg,var(--accent),#386eea); color:white; text-decoration:none;
+      font-weight:800; font-size:1.05rem; box-shadow:0 10px 30px #5142c866; transition:transform .15s; }
+    .button:hover { transform:translateY(-2px); }
+    .meta { color:var(--muted); font-size:.9rem; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:16px; margin-top:24px; }
+    .card { padding:22px; border:1px solid #283657; background:#101a30cc; border-radius:18px; }
+    .card h2 { margin:0 0 8px; font-size:1.05rem; }
+    .card p { color:var(--muted); margin:0; line-height:1.6; }
+    footer { text-align:center; color:#8190b1; font-size:.85rem; padding:35px 0 0; }
+    @media(max-width:560px){ .wrap{padding-top:28px}.hero{padding:42px 16px} }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <div class="ship" aria-hidden="true">🚀</div>
+      <div class="eyebrow">An arcade space adventure</div>
+      <h1>SPACE FLIGHT</h1>
+      <p class="sub" style="margin:0 auto">Take off, dodge the danger and see how far you can fly. Download the Windows game and start playing.</p>
+      <a class="button" href="SpaceFlight.zip" download>⬇ Download for Windows</a>
+      <div class="meta">Free download · Windows · ZIP file</div>
+    </section>
+    <section class="grid" aria-label="Download information">
+      <article class="card"><h2>📦 Install</h2><p>Download the ZIP and extract it. Open the extracted folder to find the game.</p></article>
+      <article class="card"><h2>🖥️ Play</h2><p>Double-click <strong>main.exe</strong> to launch Space Flight. No Python installation should be needed.</p></article>
+      <article class="card"><h2>🛡️ Windows warning</h2><p>Windows may show a security warning for an independently made game. Only run it if you trust the file you downloaded.</p></article>
+    </section>
+    <footer>© Space Flight · Made with Pygame</footer>
+  </main>
+</body>
+</html>
